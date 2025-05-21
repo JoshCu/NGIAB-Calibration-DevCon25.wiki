@@ -24,12 +24,12 @@ _Figure 1: End-to-end visual representation of the NextGen In A Box (NGIAB) ecos
 
 ## Navigation
 
-* [[What is NextGen?](https://claude.ai/chat/What-is-NextGen)](What-is-NextGen)
-* [[Workshop Materials](https://claude.ai/chat/Workshop-Materials)](Workshop-Materials)
-* [[Step-by-Step Instruction (Using Ready-made Data and Docker Images)](https://claude.ai/chat/Step-by-Step-Instructions)](Step-by-Step-Instructions)
-* [[Tools and Modules](https://claude.ai/chat/Tools-and-Modules)](Tools-and-Modules)
-* [[Workflow Process](https://claude.ai/chat/Workflow-Process)](Workflow-Process)
-* [[Pre-Workshop Checklist](https://claude.ai/chat/Pre-Workshop-Checklist)](Pre-Workshop-Checklist)
-* [[Development Setup](https://claude.ai/chat/Development-Setup)](Development-Setup)
-* [[Contact](https://claude.ai/chat/Contact)](Contact)
-* [[Acknowledgment](https://claude.ai/chat/Acknowledgment)](Acknowledgment)
+* [[What is NextGen?]]
+* [[Workshop Materials]]
+* [[Step-by-Step Instruction]]
+* [[Tools and Modules]]
+* [[Workflow Process]]
+* [[Pre-Workshop Checklist]]
+* [[Development Setup]]
+* [[Contact]]
+* [[Acknowledgment]]

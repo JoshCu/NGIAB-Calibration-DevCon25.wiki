@@ -5,7 +5,7 @@ Welcome to the GitHub Wiki for the CIROH DevCon 2025 workshop: **"How do I calib
 * **Date**: Thursday, May 29, 2025
 * **Time**: 1:30 PM – 3:00 PM (US Eastern Time)
 * **Address**: UVM Dudley H. Davis Center – Level 4, 590 Main Street, Burlington, VT 05405
-* **Organized by the [[Cooperative Institute for Research to Operations in Hydrology - CIROH](https://ciroh.ua.edu/devconference/)](https://ciroh.ua.edu/devconference/)**
+* **Organized by the [Cooperative Institute for Research to Operations in Hydrology - CIROH](https://ciroh.ua.edu/devconference/)**
 
 ## Workshop Purpose
 
@@ -24,12 +24,12 @@ _Figure 1: End-to-end visual representation of the NextGen In A Box (NGIAB) ecos
 
 ## Navigation
 
-* [[What is NextGen?]]
-* [[Workshop Materials]]
-* [[Step-by-Step Instruction]]
-* [[Tools and Modules]]
-* [[Workflow Process]]
-* [[Pre-Workshop Checklist]]
-* [[Development Setup]]
-* [[Contact]]
-* [[Acknowledgment]]
+* [What is NextGen?](What-is-NextGen)
+* [Workshop Materials](Workshop-Materials)
+* [Step-by-Step Instruction (Using Ready-made Data and Docker Images)](Step-by-Step-Instructions)
+* [Tools and Modules](Tools-and-Modules)
+* [Workflow Process](Workflow-Process)
+* [Pre-Workshop Checklist](Pre-Workshop-Checklist)
+* [Development Setup](Development-Setup)
+* [Contact](Contact)
+* [Acknowledgment](Acknowledgment)

@@ -18,15 +18,15 @@ NGEN-Cal refers to the supporting code and workflows designed for the automated 
 
 ## 3. NGIAB-Data-Preprocess
 
-This tool prepares data to run a NextGen simulation by creating a run package that can be used with NGIAB. It uses geometry and model attributes from the [[v2.2 hydrofabric](https://lynker-spatial.s3-us-west-2.amazonaws.com/hydrofabric/v2.2/conus/conus_nextgen.gpkg)](https://lynker-spatial.s3-us-west-2.amazonaws.com/hydrofabric/v2.2/conus/conus_nextgen.gpkg).
+This tool prepares data to run a NextGen simulation by creating a run package that can be used with NGIAB. It uses geometry and model attributes from the [v2.2 hydrofabric](https://lynker-spatial.s3-us-west-2.amazonaws.com/hydrofabric/v2.2/conus/conus_nextgen.gpkg).
 
 The raw forcing data sources it can process include:
-- [[NWM retrospective v3 forcing](https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/index.html#CONUS/zarr/forcing/)](https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/index.html#CONUS/zarr/forcing/) data 
-- [[AORC 1km gridded data](https://noaa-nws-aorc-v1-1-1km.s3.amazonaws.com/index.html)](https://noaa-nws-aorc-v1-1-1km.s3.amazonaws.com/index.html)
+- [NWM retrospective v3 forcing](https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/index.html#CONUS/zarr/forcing/) data 
+- [AORC 1km gridded data](https://noaa-nws-aorc-v1-1-1km.s3.amazonaws.com/index.html)
 
 ## 4. NGIAB-Cal
 
-This is a utility that works with the [[NGIAB folder structure](https://docs.ciroh.org/training-NGIAB-101/data-preparation.html#nextgen-run-directory-structure-ngen-run)](https://docs.ciroh.org/training-NGIAB-101/data-preparation.html#nextgen-run-directory-structure-ngen-run). It automates the creation of a calibration directory with all necessary configuration files to run a modified version of [[ngen-cal](https://github.com/CIROH-UA/ngen-cal/tree/ngiab_cal)](https://github.com/CIROH-UA/ngen-cal/tree/ngiab_cal).
+This is a utility that works with the [NGIAB folder structure](https://docs.ciroh.org/training-NGIAB-101/data-preparation.html#nextgen-run-directory-structure-ngen-run). It automates the creation of a calibration directory with all necessary configuration files to run a modified version of [ngen-cal](https://github.com/CIROH-UA/ngen-cal/tree/ngiab_cal).
 
 The tool simplifies these key tasks:
 - Creating calibration configurations
@@ -35,4 +35,4 @@ The tool simplifies these key tasks:
 
 The tool applies a standard hydrological modeling workflow, which involves warmup, calibration, and validation periods. The --warmup period is crucial for allowing the model to reach a stable state before its performance is evaluated against observed data.
 
-[[Back to Home]](Home)
+[Back to Home](Home)

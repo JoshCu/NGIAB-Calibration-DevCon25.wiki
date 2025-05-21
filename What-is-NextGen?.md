@@ -17,4 +17,4 @@ NextGen is designed to be flexible and can be built and run on various platforms
 * High-Performance Computing (HPC) clusters.
 * Personal computers (macOS, Windows via WSL2, Linux) using containerization tools like Docker [Singularity on HPC].
 
-[[Back to Home](https://claude.ai/chat/Home)](Home)
+[[Back to Home]](Home)
